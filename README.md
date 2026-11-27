@@ -1,34 +1,40 @@
-# Task 2: Customer Churn Analysis
+# Task 3 - Web Traffic Analytics
 
 ## Objective
-Analyze customer churn patterns and explore how contract type, tenure, and monthly charges relate to churn.
+Analyze website traffic to understand visitor sources, device usage, engagement, and conversions.
+
+## Dataset
+`data/web_traffic.csv` is a small synthetic sample dataset created for learning and demonstration. It contains date, traffic source, device, sessions, page views, bounce rate, average session duration, and conversions.
 
 ## Tools
 - Python
 - Pandas
 - Matplotlib
 
+## How to run
+1. Install Python.
+2. Install dependencies:
+   `pip install -r requirements.txt`
+3. Run:
+   `python analyze_traffic.py`
+
+## Analysis performed
+- Validates and cleans the dataset.
+- Calculates total sessions, page views, conversions, weighted bounce rate, conversion rate, and pages per session.
+- Compares sessions by traffic source and device.
+- Displays daily session trends.
+- Exports charts, cleaned data, summaries, and a text report to `outputs/`.
+
 ## Project structure
 ```text
-Task2_Customer_Churn_Analysis/
-├── data/customer_churn.csv
-├── outputs/                 # generated charts, report, cleaned CSV
-├── analyze_churn.py
+Task3_Web_Traffic_Analytics/
+├── data/
+│   └── web_traffic.csv
+├── outputs/
+├── analyze_traffic.py
 ├── requirements.txt
 └── README.md
 ```
 
-## Run
-```bash
-pip install -r requirements.txt
-python analyze_churn.py
-```
-
-## Analysis included
-1. Overall churn count and churn rate.
-2. Churn rate by contract type.
-3. Average monthly charges by churn status.
-4. Export of cleaned data, charts, and a text report.
-
-## Dataset
-The dataset is synthetic sample data created for this educational project. It is small and is intended to demonstrate an analysis workflow, not to represent real customer behavior.
+## Note
+The included data is synthetic and is not actual website analytics or real customer information.

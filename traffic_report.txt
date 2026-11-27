@@ -1,0 +1,25 @@
+WEB TRAFFIC ANALYTICS REPORT
+============================
+Dataset rows analyzed: 24
+Total sessions: 6490
+Total page views: 21315
+Total conversions: 489
+Weighted average bounce rate: 42.92%
+Conversion rate: 7.53%
+Pages per session: 3.28
+
+Sessions by source:
+                sessions  conversions
+source                               
+Organic Search      2595          208
+Social              1180           47
+Direct              1085          102
+Paid Search         1075           86
+Referral             555           46
+
+Sessions by device:
+device
+Mobile     3625
+Desktop    2865
+
+Note: This is a small synthetic sample dataset created for learning and demonstration.

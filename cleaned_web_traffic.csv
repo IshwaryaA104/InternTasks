@@ -1,0 +1,25 @@
+date,source,device,sessions,page_views,bounce_rate,avg_session_duration_seconds,conversions
+2026-10-01,Organic Search,Mobile,420,1260,42,185,28
+2026-10-01,Social,Mobile,260,650,58,92,10
+2026-10-01,Direct,Desktop,180,720,35,240,19
+2026-10-02,Organic Search,Desktop,390,1404,38,220,31
+2026-10-02,Paid Search,Mobile,310,930,49,150,22
+2026-10-02,Social,Desktop,150,390,61,105,6
+2026-10-03,Direct,Mobile,230,690,40,175,17
+2026-10-03,Referral,Desktop,120,480,33,260,14
+2026-10-03,Paid Search,Desktop,205,820,44,205,18
+2026-10-04,Organic Search,Mobile,460,1472,39,198,34
+2026-10-04,Social,Mobile,290,725,60,88,11
+2026-10-04,Referral,Mobile,135,405,47,135,7
+2026-10-05,Direct,Desktop,210,840,34,255,23
+2026-10-05,Paid Search,Mobile,335,1005,46,190,25
+2026-10-05,Organic Search,Desktop,410,1558,36,230,36
+2026-10-06,Social,Desktop,175,455,57,112,8
+2026-10-06,Referral,Desktop,145,580,31,275,16
+2026-10-06,Direct,Mobile,245,735,41,168,18
+2026-10-07,Organic Search,Mobile,480,1536,37,210,39
+2026-10-07,Paid Search,Desktop,225,900,43,215,21
+2026-10-07,Social,Mobile,305,762,59,95,12
+2026-10-08,Referral,Mobile,155,465,45,145,9
+2026-10-08,Direct,Desktop,220,880,32,265,25
+2026-10-08,Organic Search,Desktop,435,1653,35,245,40
