@@ -1,0 +1,10 @@
+customer_id,name,email,age,gender,signup_date,purchase_amount
+C001,Anu,anu@example.com,21,Female,2026-05-01,1250.5
+C002,Bala,bala@example.com,22,Male,,900.0
+C003,Charu,charu@example.com,23,Female,,1500.0
+C004,Devi,,22,Female,2026-08-01,700.0
+C005,Ezhil,ezhil@example.com,25,Male,,1200.0
+C006,Farah,farah@example.com,19,Other,2026-10-01,1100.0
+C007,Gokul,gokul@example.com,22,Male,2026-11-01,1100.0
+C008,Hari,hari@example.com,22,Male,2026-12-01,800.0
+C009,Ira,ira@example.com,20,Female,,1100.0

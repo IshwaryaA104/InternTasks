@@ -1,0 +1,15 @@
+DATA CLEANING REPORT
+--------------------
+Rows before cleaning: 10
+Exact duplicate rows removed: 1
+Rows after cleaning: 9
+Missing values after cleaning: 5
+
+Cleaning actions:
+- Trimmed whitespace and standardized email casing.
+- Standardized gender labels.
+- Removed exact duplicate records.
+- Converted age and purchase amount to numeric values.
+- Parsed signup dates and marked invalid dates as missing.
+- Validated email format, age range, gender, and non-negative purchase amount.
+- Filled missing numeric values with the median and missing gender with 'Not Specified'.
