@@ -1,44 +1,69 @@
-# Task 1: Data Cleaning & Structural Validation
+"""
+Task 1: Data Cleaning & Structural Validation
+This version matches the current GitHub repository layout (all files in the root).
+Run: python clean_data.py
+"""
+from pathlib import Path
+import pandas as pd
 
-## Objective
-Transform a raw customer dataset into a consistent, analysis-ready dataset by handling duplicate rows, missing values, inconsistent formats, and invalid values.
+ROOT = Path(__file__).resolve().parent
+INPUT_FILE = ROOT / "raw_customers.csv"
+OUTPUT_FILE = ROOT / "cleaned_customers.csv"
+REPORT_FILE = ROOT / "cleaning_report.txt"
 
-## Tools
-- Python
-- Pandas
+df = pd.read_csv(INPUT_FILE)
+initial_rows = len(df)
 
-## Project structure
-```text
-task1_data_cleaning_validation/
-├── data/
-│   ├── raw_customers.csv
-│   ├── cleaned_customers.csv   # generated after running the script
-│   └── cleaning_report.txt     # generated after running the script
-├── src/
-│   └── clean_data.py
-├── requirements.txt
-└── README.md
-```
+for col in ["customer_id", "name", "email", "gender"]:
+    df[col] = df[col].astype("string").str.strip()
 
-## How to run
-1. Install Python 3.9 or later.
-2. Install dependencies:
-   `pip install -r requirements.txt`
-3. Run:
-   `python src/clean_data.py`
+df["email"] = df["email"].str.lower()
+df["gender"] = df["gender"].replace({"F": "Female", "M": "Male", "f": "Female", "m": "Male"})
 
-## Cleaning steps
-1. Trim whitespace and standardize email text.
-2. Standardize gender labels (F/M to Female/Male).
-3. Remove exact duplicate records.
-4. Convert age and purchase amount to numeric values.
-5. Parse dates and flag invalid dates.
-6. Validate email format, age range, gender, and purchase amount.
-7. Fill missing numeric values using the median and missing gender using `Not Specified`.
-8. Export the cleaned CSV and a text report.
+before_duplicates = len(df)
+df = df.drop_duplicates()
+duplicates_removed = before_duplicates - len(df)
 
-## Dataset note
-The included customer data is synthetic and created only for this learning project. It does not contain real customer information.
+df["age"] = pd.to_numeric(df["age"], errors="coerce")
+df["purchase_amount"] = pd.to_numeric(
+    df["purchase_amount"].astype("string").str.replace(",", "", regex=False).str.strip(),
+    errors="coerce"
+)
+df["signup_date"] = pd.to_datetime(df["signup_date"], errors="coerce", dayfirst=True)
 
-## Expected output
-The script creates `data/cleaned_customers.csv` and `data/cleaning_report.txt`.
+df.loc[~df["email"].str.match(r"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$", na=False), "email"] = pd.NA
+df.loc[~df["age"].between(13, 100), "age"] = pd.NA
+df.loc[df["purchase_amount"] < 0, "purchase_amount"] = pd.NA
+df.loc[~df["gender"].isin(["Female", "Male", "Other"]), "gender"] = pd.NA
+
+df["age"] = df["age"].fillna(df["age"].median())
+df["purchase_amount"] = df["purchase_amount"].fillna(df["purchase_amount"].median())
+df["gender"] = df["gender"].fillna("Not Specified")
+
+df = df.dropna(subset=["customer_id", "name"])
+df["age"] = df["age"].round().astype(int)
+df["purchase_amount"] = df["purchase_amount"].round(2)
+df["signup_date"] = df["signup_date"].dt.strftime("%Y-%m-%d")
+
+df.to_csv(OUTPUT_FILE, index=False)
+
+report = [
+    "DATA CLEANING REPORT",
+    "--------------------",
+    f"Rows before cleaning: {initial_rows}",
+    f"Exact duplicate rows removed: {duplicates_removed}",
+    f"Rows after cleaning: {len(df)}",
+    f"Missing values after cleaning: {int(df.isna().sum().sum())}",
+    "",
+    "Cleaning actions:",
+    "- Trimmed whitespace and standardized email casing.",
+    "- Standardized gender labels.",
+    "- Removed exact duplicate records.",
+    "- Converted age and purchase amount to numeric values.",
+    "- Parsed signup dates and marked invalid dates as missing.",
+    "- Validated email format, age range, gender, and non-negative purchase amount.",
+    "- Filled missing numeric values with the median and missing gender with 'Not Specified'.",
+]
+REPORT_FILE.write_text("\\n".join(report), encoding="utf-8")
+print("\\n".join(report))
+print(f"\\nCleaned dataset saved to: {OUTPUT_FILE.name}")
