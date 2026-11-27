@@ -1,20 +1,5 @@
-DATA CLEANING REPORT
---------------------
-Rows before cleaning: 10
-Exact duplicate rows removed: 1
-Rows after cleaning: 9
-Missing values after cleaning: 5
-
-Cleaning actions:
-- Trimmed whitespace and standardized email casing.
-- Standardized gender labels.
-- Removed exact duplicate records.
-- Converted age and purchase amount to numeric values.
-- Parsed signup dates and marked invalid dates as missing.
-- Validated email format, age range, gender, and non-negative purchase amount.
-- Filled missing numeric values with the median and missing gender with 'Not Specified'.
-
-Cleaned file saved to: /mnt/data/task1_data_cleaning_validation/data/cleaned_customers.csv
+CUSTOMER CHURN ANALYSIS REPORT\n------------------------------\nTotal customers analyzed: 20\nCustomers churned: 8\nOverall churn rate: 40.00%\nAverage monthly charges (stayed): 61.83\nAverage monthly charges (churned): 68.30\n\nChurn rate by contract type:\n- Month-to-month: 80.00%\n- One year: 0.00%\n- Two year: 0.00%\n\nInterpretation:\n- Compare churn rates across contract types to identify customer groups needing retention support.\n- Review monthly charges and tenure alongside contract type before making business decisions.\n- This is a small synthetic learning dataset; findings are illustrative, not representative of a real company.
+\nCharts and cleaned data saved in the outputs folder.
 Spreadsheet runtime warmup failed during python startup
 Traceback (most recent call last):
   File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup

@@ -1,0 +1,21 @@
+customer_id,contract,tenure_months,monthly_charges,total_charges,internet_service,churn
+1001,Month-to-month,1,29.9,29.9,Fiber optic,Yes
+1002,One year,0,56.0,672.0,DSL,No
+1003,Month-to-month,1,85.5,256.5,Fiber optic,Yes
+1004,Two year,0,64.0,1536.0,DSL,No
+1005,Month-to-month,1,45.0,45.0,No,Yes
+1006,One year,0,70.0,840.0,Fiber optic,No
+1007,Month-to-month,1,95.0,190.0,Fiber optic,Yes
+1008,Two year,0,52.0,1248.0,DSL,No
+1009,Month-to-month,1,35.0,105.0,No,No
+1010,One year,0,78.0,936.0,Fiber optic,No
+1011,Month-to-month,1,62.0,124.0,DSL,Yes
+1012,Two year,0,89.0,2136.0,Fiber optic,No
+1013,Month-to-month,1,49.0,98.0,DSL,Yes
+1014,One year,0,58.0,116.0,No,No
+1015,Month-to-month,1,105.0,315.0,Fiber optic,Yes
+1016,Two year,0,42.0,1008.0,DSL,No
+1017,Month-to-month,1,75.0,150.0,Fiber optic,Yes
+1018,One year,0,67.0,804.0,DSL,No
+1019,Month-to-month,1,39.0,78.0,No,No
+1020,Two year,0,92.0,2208.0,Fiber optic,No
