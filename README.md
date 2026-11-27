@@ -16,7 +16,7 @@ Install the dependency:
 pip install -r requirements.txt
 Run the program from the repository root:
 python clean_data.py
-The program reads raw_customers.csv and creates/updates cleaned_customers.csv and cleaning_report.txt in the same folder.
+The program reads raw_customers.csv and creates or updates cleaned_customers.csv and cleaning_report.txt in the same folder.
 Cleaning process
 Trim whitespace and standardize email casing.
 Standardize gender labels (F/M to Female/Male).
