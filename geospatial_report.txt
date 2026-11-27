@@ -1,0 +1,34 @@
+GEOSPATIAL DATA ANALYSIS REPORT
+================================
+Valid records analyzed: 14
+Number of locations: 7
+Total visits: 2390
+
+Visits by location:
+location
+Chennai       650
+Coimbatore    400
+Trichy        390
+Salem         280
+Madurai       280
+Karur         215
+Erode         175
+
+Visits by category:
+category
+Shopping      975
+Healthcare    770
+Education     645
+
+Distance from Karur:
+location
+Karur           0.00
+Erode          57.72
+Trichy         68.36
+Salem          78.67
+Madurai       114.60
+Coimbatore    121.33
+Chennai       332.25
+
+Note: The dataset is synthetic and is intended only for learning and demonstration.
+The scatter plot uses latitude and longitude coordinates; it is not a street-level map.

@@ -1,0 +1,15 @@
+location,latitude,longitude,category,visits
+Karur,10.9601,78.0766,Education,120
+Karur,10.9570,78.0800,Healthcare,95
+Trichy,10.7905,78.7047,Education,180
+Trichy,10.8150,78.6850,Shopping,210
+Coimbatore,11.0168,76.9558,Healthcare,160
+Coimbatore,11.0050,76.9660,Shopping,240
+Madurai,9.9252,78.1198,Education,150
+Madurai,9.9300,78.1100,Healthcare,130
+Salem,11.6643,78.1460,Shopping,175
+Salem,11.6700,78.1550,Education,105
+Chennai,13.0827,80.2707,Healthcare,300
+Chennai,13.0600,80.2500,Shopping,350
+Erode,11.3410,77.7172,Education,90
+Erode,11.3500,77.7250,Healthcare,85

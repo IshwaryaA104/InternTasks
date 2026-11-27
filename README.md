@@ -1,10 +1,10 @@
-# Task 3 - Web Traffic Analytics
+# Task 4 - Geospatial Data Analysis
 
 ## Objective
-Analyze website traffic to understand visitor sources, device usage, engagement, and conversions.
+Explore sample location data using latitude and longitude, compare visits across locations and categories, and calculate approximate distances from a reference point.
 
 ## Dataset
-`data/web_traffic.csv` is a small synthetic sample dataset created for learning and demonstration. It contains date, traffic source, device, sessions, page views, bounce rate, average session duration, and conversions.
+`data/locations.csv` contains synthetic sample locations in Tamil Nadu with latitude, longitude, category, and visit counts. It is created for learning and is not live or official data.
 
 ## Tools
 - Python
@@ -13,28 +13,26 @@ Analyze website traffic to understand visitor sources, device usage, engagement,
 
 ## How to run
 1. Install Python.
-2. Install dependencies:
-   `pip install -r requirements.txt`
-3. Run:
-   `python analyze_traffic.py`
+2. Install packages: `pip install -r requirements.txt`
+3. Run: `python analyze_geospatial.py`
 
-## Analysis performed
-- Validates and cleans the dataset.
-- Calculates total sessions, page views, conversions, weighted bounce rate, conversion rate, and pages per session.
-- Compares sessions by traffic source and device.
-- Displays daily session trends.
-- Exports charts, cleaned data, summaries, and a text report to `outputs/`.
+## Analysis
+- Removes duplicate and invalid records.
+- Summarizes visits by location and category.
+- Plots sample locations using latitude and longitude.
+- Calculates approximate distance from Karur using the Haversine formula.
+- Exports charts, CSV summaries, and a text report to `outputs/`.
 
 ## Project structure
 ```text
-Task3_Web_Traffic_Analytics/
+Task4_Geospatial_Data_Analysis/
 ├── data/
-│   └── web_traffic.csv
+│   └── locations.csv
 ├── outputs/
-├── analyze_traffic.py
+├── analyze_geospatial.py
 ├── requirements.txt
 └── README.md
 ```
 
 ## Note
-The included data is synthetic and is not actual website analytics or real customer information.
+The data is synthetic and intended for demonstration only. The coordinate plot is a simple scatter visualization, not a detailed road or boundary map.
